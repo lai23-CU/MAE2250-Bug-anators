@@ -1,259 +1,259 @@
 
 # Lanternfly Terminator
 
-**Team:** Bug-anators
-**Client(s):** Cornell CALS Extension / E\&J Gallo Winery / National Grape  
+*Mechanical Product Design | CAD | Prototyping | Design Validation*
+
+**Cornell University — Mechanical Engineering Design Project**
+
+**Team:** Bug-anators  
+**Clients:** Cornell CALS Extension, E&J Gallo Winery, and National Grape
+
+---
+
+## Project Overview
+
+Our five-person engineering team developed a retractable protective enclosure designed to prevent spotted lanternflies (SLFs) from reaching grapevines while maintaining accessibility for harvesting operations.
+
+Working with industry clients, we explored how thoughtful mechanical design could provide a preventative alternative to conventional pesticide-based approaches. Throughout the semester, we translated client needs into design requirements, developed concepts, fabricated physical prototypes, and evaluated their performance through iterative testing.
+
+**Core Design Focus:**
+- Human-centered product development
+- Mechanical mechanism design
+- CAD modeling and physical prototyping
+- Material selection and manufacturability
+- Product functionality and reliability
+- Testing and iterative design improvement
 
 ---
 
 ## Table of Contents
-- [Client Pitch](#client-pitch)
+
+- [Design Challenge](#design-challenge)
+- [Concept Development](#concept-development)
+- [Mechanical Design](#mechanical-design)
 - [Functional Prototype](#functional-prototype)
-- [Final Exhibit & Client Report](#final-exhibit--client-report)
+- [Testing and Design Validation](#testing-and-design-validation)
+- [Final Design](#final-design)
+- [Project Reflection](#project-reflection)
+- [Project Documentation](#project-documentation)
 
 ---
 
-## Client Pitch
-<a id="client-pitch"></a>
+## Design Challenge
 
-## Problem statement 
+Grape farms supplying wineries and juice processors face increasing challenges associated with spotted lanternfly infestations during the growing and harvesting seasons.
 
-Grape farms supplying wineries and juice processors are increasingly impacted by Spotted Lanternflies (SLFs) during the growing and harvesting season. A Penn State-Cornell study found that more than 60% SLFs were harvested directly into 1.5-ton grape bins (up to 80% in some rows). Under current quality standards, a juice load may be rejected if just 1-2 insect fragments are detected in a 1,000-gram core sample. The grape vines also lose vitality after the SLF attaches to the vines. While current strategies focus on applying pesticides, they are too expensive as a constant preventive measure. Our plan focuses specifically on stopping adult SLFs from reaching and settling on vines by intercepting them at key hotspots and entry points in the vineyard. 
-  
+A Penn State–Cornell study found that more than 60% of spotted lanternflies were harvested directly into 1.5-ton grape bins, with rates reaching 80% in some rows. Under existing quality standards, even small amounts of insect contamination can result in rejected grape juice loads.
 
-## Impact
-The NY grape industry is valued at $16.81 billion annually, but the increase in SLF infestations causes a significant decrease in this number. By keeping SLFs off grapevines pre-harvest, we reduce infestations. Once SLFs land on vines, they are difficult to control across an area and can rapidly degrade the quality of the harvest. Focusing on this issue lessens SLFs’ impact on product safety, taste, and the economic value of the harvested grapes. 
+Conventional pesticide-based approaches can be costly when used continuously as preventative measures.
 
-## Proposed direction(s)
+Our challenge was to develop a practical solution that would reduce insect contamination while accommodating existing vineyard operations.
 
-### Concept A (primary): <SLF Automated Scent Trap>
+### Design Requirements
 
-**What it is:** 
-Our concept is a scented (Tree of Heaven, etc.) SLF trap that attracts and eliminates them via an electric grid, adhesive, or mechanical suction trap. The device will be weather-proof and self-sufficient (power supply and SLF removal). The SLF would be collected in a section that the users can empty and switch out.
+Our team identified several important considerations:
 
-**How it would be used:**
--Set up a trap at hotspot; apply the mechanism
--Scent lures SLF away from the grapevines
+- Prevent spotted lanternflies from reaching grapevines.
+- Maintain accessibility for mechanical harvesting.
+- Minimize additional labor and maintenance.
+- Reduce reliance on pesticides.
+- Maintain structural stability during operation.
+- Develop a mechanism capable of repeated, reliable use.
 
-**Why it’s better than the status quo:**
--Less Costly than Pesticides
--Avoids repeated harvester tool change
+---
 
-**End-of-semester proof-of-concept:** 
-By the semester’s end, we aim to validate the functionality of our auto scent dispersion and elimination methods by testing flying objects similar to SLFs to get the desired response from the mechanism. 
+## Concept Development
 
-## Key risks / unknowns
+### Initial Concept: Automated Scent Trap
 
--Potential ecological impact on non-target species: Our device’s mechanisms might attract and harm pollinators and beneficial predators, affecting the vineyards’ ecosystem. To derisk: we can use a scent that minimizes the harm done to pollinators and conduct small-scale field tests.
--Maintenance and Usability: Devices require routine maintenance (clear dead insects, refill chemicals, supply power) across many acres of land, thus needing additional labor to operate. To derisk, a bigger capacity can be used to reduce the required maintenance times.
+Our initial concept explored a self-contained insect trap that would attract spotted lanternflies using scent-based lures.
 
+Although this approach offered potential benefits, several uncertainties remained regarding insect attraction behavior, maintenance requirements, ecological impacts, and scalability.
 
-## Questions for the client
-Focus on questions they can answer from lived experience.
-1. **Is this design worth pursuing given the complex nature of SLF attraction behavior?**  
-   *Decision affected:* Whether to prioritize scent engineering or focus solely on mechanical interception.
+### Design Evolution
 
-2. **Could this design realistically reduce SLF presence on grapevines at harvest scale?**  
-   *Decision affected:* Whether to design for localized hotspot control or distributed vineyard deployment.
+As the project progressed, our team shifted toward a physical exclusion approach.
 
-3. **What scents are most attractive to SLFs while minimizing harm to pollinators?**  
-   *Decision affected:* Scent selection and ecological mitigation strategy.
+Rather than attracting and eliminating insects, the revised concept focused on preventing them from reaching grapevines in the first place.
 
-4. **How are live SLF hotspot locations currently identified?**  
-   *Decision affected:* Whether trap placement should be fixed, mobile, or sensor-guided.
+This transition led to the development of a retractable protective enclosure that could provide a physical barrier while remaining accessible during vineyard operations.
 
-5. **Can traps be placed directly at Tree of Heaven or vine hotspots to eliminate the need for artificial scent dispersal?**  
-   *Decision affected:* Whether to simplify system design and remove the active scent mechanism.
+The design evolution emphasized the importance of evaluating not only whether a concept could function mechanically, but also whether it could address practical user needs.
 
+---
 
+## Mechanical Design
 
-## References
+The enclosure combines several mechanical components to achieve controlled expansion, contraction, and structural support.
 
-- Penn State–Cornell mechanical harvester SLF study (client background source)
-- Inspiration for scented insect trap design:  
-- Inspiration for scented insect trap design:  
-  [Dynatrap Outdoor Insect Trap](https://www.walmart.com/ip/Dynatrap-1-Acre-Outdoor-Insect-Trap/15703653119)
+### Scissor Linkage System
 
+The scissor linkage enables horizontal expansion and contraction of the enclosure.
 
+Its geometry allows the structure to transition between compact and expanded configurations while maintaining coordinated movement.
 
-  ---
+### Wheel–Rail Guidance System
+
+A wheel–rail mechanism guides the structure along a fixed path.
+
+This system supports controlled movement and helps maintain alignment during expansion and contraction.
+
+### Structural Frame
+
+The aluminum frame provides structural support and maintains alignment between mechanical components.
+
+The frame was designed to resist deformation and support the enclosure throughout operation.
+
+### Protective Mesh
+
+A mesh barrier provides physical insect exclusion while allowing airflow and light to reach the grapevines.
+
+### Operating Principle
+
+1. The user manually pushes or pulls the frame.
+2. The scissor linkage expands or contracts.
+3. The wheel–rail system guides the movement.
+4. The enclosure transitions between an open configuration for access and a closed configuration for protection.
+
+---
 
 ## Functional Prototype
-<a id="functional-prototype"></a>
 
-### Overview
+The functional prototype was developed to evaluate the core mechanical behavior of the enclosure before completing the final design.
 
-The goal of this prototype is to develop a retractable protective enclosure that prevents spotted lanternflies (SLFs) from reaching grapevines while still allowing easy access for harvesting.
+Our primary objectives were to determine whether the system could:
 
-This prototype focuses on validating the **core mechanical behavior of the system**, specifically whether the structure can:
-- Expand and contract smoothly  
-- Maintain structural integrity under load  
-- Operate reliably over repeated use  
+- Expand and contract smoothly.
+- Maintain structural integrity under applied loads.
+- Preserve alignment during movement.
+- Operate reliably over repeated cycles.
 
-The intent of this iteration is not final performance, but to identify **mechanical weaknesses and failure points** before building the final prototype.
+Rather than treating the initial prototype as a finished product, we used it to identify mechanical weaknesses and opportunities for improvement.
 
-This prototype specifically targets the primary mechanical risks identified in our design, including deformation under load, misalignment during motion, and loosening under repeated cycling.
+The prototype focused on three primary design risks: structural deformation, motion misalignment, and fastener loosening.
 
----
-
-## Design Documentation
-
-### Key Mechanisms
-
-**Scissor Linkage System**  
-The scissor linkage enables horizontal expansion and contraction of the enclosure. It is the primary mechanism responsible for controlling the system’s motion and maintaining the geometry of the structure during operation.
-
-**Wheel–Rail System**  
-The wheel–rail system guides the movement of the structure along a fixed path. It ensures that expansion and contraction occur in a controlled and aligned manner, preventing unwanted lateral motion.
-
-**Rigid Frame**  
-The aluminum frame provides structural support for the entire system. It maintains alignment between components and resists deformation during operation.
-
-**Mesh Enclosure (Planned)**  
-The mesh is intended to act as a physical barrier to prevent SLFs from reaching the vines while still allowing airflow and light. This component was not included in the current prototype due to part delays, but its integration is critical for the final design.
+The protective mesh was planned but was not incorporated into this iteration due to component delivery delays.
 
 ---
 
-### How It Works
+## Testing and Design Validation
 
-- **Input:** The user manually actuates the system by pushing or pulling the frame  
-- **Motion:** The scissor linkage expands or contracts, while the wheel system guides motion along the rail  
-- **Output:** The structure transitions between an open state (for access) and a closed state (for protection)  
+### 01 — Structural Stability
 
----
+**Objective**
 
-## Design Tests
+Evaluate the ability of the scissor linkage to maintain structural integrity under applied loads.
 
-### 1. Scissor Linkage Structural Test
+**Testing Method**
 
-**What we tested:**  
-The ability of the scissor linkage to maintain structural integrity under load without excessive deformation.
+Weights were incrementally added in 88 g increments to both sides of the linkage. The resulting structural tilt was measured.
 
-**How we tested:**  
-Weights were incrementally added in 88 g increments to both sides of the linkage to simulate loading conditions. The resulting tilt of the structure was measured.
+| Applied Load | Observed Tilt |
+| --- | --- |
+| 88 g | Approximately 6° |
+| 176 g | Approximately 10° |
+| 264 g | Approximately 10°, with audible creaking |
+| 352 g | Approximately 10°, stabilized by screw coupling |
 
-**Results:**  
-- 88 g → ~6° tilt  
-- 176 g → ~10° tilt  
-- 264 g → ~10° tilt with audible creaking  
-- 352 g → ~10° tilt, stabilized due to screw coupling  
+**Design Findings**
 
-**Takeaway:**  
-The linkage remained functional under load, but deformation occurred at relatively low weights. The plateau in tilt suggests the system stabilizes due to joint constraints rather than material stiffness. The creaking indicates that the current wooden material is approaching its structural limits.
+The linkage remained functional under loading but experienced noticeable deformation.
 
-**Next iteration:**  
-Replace wooden members with aluminum to increase stiffness and reduce deformation. Improve joint design to better resist out-of-plane motion.
+The results indicated opportunities to improve material stiffness and joint stability.
 
----
+**Proposed Improvements**
 
-### 2. Wheel–Rail Motion Test
-
-**What we tested:**  
-The ability of the system to move smoothly along the rail without jamming or misalignment.
-
-**How we tested:**  
-The system was repeatedly moved back and forth along the full rail length. Instances of jamming and interruptions in motion were recorded.
-
-**Results:**  
-- Early cycles: smooth motion with no jamming  
-- Later cycles: up to 3 jams per cycle  
-
-**Takeaway:**  
-The system generally performs well, but becomes more sensitive to alignment over time. Much of the jamming appears to be caused by inconsistent manual input rather than fundamental design failure.
-
-**Next iteration:**  
-Introduce alignment guides or constraints to reduce sensitivity to user input. Implement motorized actuation for more consistent motion.
+- Replace wooden linkage members with aluminum.
+- Improve joint geometry.
+- Increase resistance to out-of-plane deformation.
 
 ---
 
-### 3. Fastener Reliability Test
+### 02 — Motion Reliability
 
-**What we tested:**  
-Whether fasteners remain secure under repeated expansion and contraction cycles.
+**Objective**
 
-**How we tested:**  
-The system was operated for multiple cycles, after which all fasteners were inspected for loosening.
+Evaluate the ability of the wheel–rail system to provide smooth and consistent movement.
 
-**Results:**  
-- Early cycles: 0 loosened fasteners  
-- Later cycles: up to 4 loosened fasteners  
+**Testing Method**
 
-**Takeaway:**  
-Fasteners progressively loosen due to vibration and repeated motion, reducing system reliability over time.
+The prototype was repeatedly expanded and contracted along the full rail length. Instances of jamming and motion interruptions were recorded.
 
-**Next iteration:**  
-Incorporate locking mechanisms such as lock nuts, washers, or thread-locking adhesive. Improve joint design to reduce vibration at connection points.
+**Results**
 
----
+- Early cycles demonstrated smooth motion without jamming.
+- Later cycles experienced up to three jams per cycle.
 
-## Success Criteria
+**Design Findings**
 
-**Structural Stability**  
-- The structure must remain upright with ≤ 5 in deflection  
-- No structural failure after 20 cycles  
+The system became increasingly sensitive to alignment and inconsistent manual input.
 
-**Smooth Motion**  
-- The system must travel the full rail length without derailment  
-- No interruptions in motion longer than 5 seconds  
+**Proposed Improvements**
 
-**Fastener Reliability**  
-- ≤ 10% of fasteners require retightening after 20 cycles  
-- No complete fastener failure  
+- Introduce additional alignment guides.
+- Improve wheel–rail tolerances.
+- Explore motorized actuation for more consistent movement.
 
 ---
 
-## Exhibit Demonstration
+### 03 — Fastener Reliability
 
-The prototype will be demonstrated through repeated expansion and contraction cycles along the rail.
+**Objective**
 
-The audience will observe:
-- Smooth and continuous motion of the scissor linkage  
-- Coordinated interaction between the linkage and wheel–rail system  
-- Transition between fully open and fully enclosed configurations  
+Evaluate the reliability of mechanical connections during repeated operation.
 
-To provide a quantitative measure of performance, the time required to complete one full cycle will be recorded and compared across multiple trials.
+**Testing Method**
+
+Fasteners were inspected following repeated expansion and contraction cycles.
+
+**Results**
+
+- Early cycles showed no loosened fasteners.
+- Later cycles revealed up to four loosened fasteners.
+
+**Design Findings**
+
+Repeated motion and vibration contributed to progressive fastener loosening.
+
+**Proposed Improvements**
+
+- Incorporate locking nuts and washers.
+- Explore thread-locking adhesives.
+- Improve vibration resistance at connection points.
 
 ---
 
-## ## Functional Prototype Report
-[View Full Functional Prototype Report](https://drive.google.com/file/d/1Aa2GAreDVGRJZIGoRSM6plzzSvkc97bm/view?usp=sharing)
+### Performance Criteria
 
+| Design Area | Target Performance |
+| --- | --- |
+| Structural stability | Maximum deflection of 5 inches |
+| Structural durability | No structural failure after 20 cycles |
+| Motion reliability | Full rail travel without derailment |
+| Motion consistency | No interruptions exceeding 5 seconds |
+| Fastener reliability | No more than 10% requiring retightening after 20 cycles |
+
+These criteria provided measurable targets for evaluating functionality and guiding subsequent design iterations.
 
 ---
 
-## Final Exhibit & Client Report
-<a id="final-exhibit--client-report"></a>
+## Final Design
 
-### Final Design
+The final prototype incorporated the core mechanical systems into a retractable vineyard enclosure.
 
-Over the course of the semester, our team refined our original spotted lanternfly mitigation concept into a retractable vineyard enclosure designed to prevent SLFs from reaching grapevines while remaining compatible with mechanical harvesting operations.
-
-The final prototype featured:
+### Key Features
 
 - Expandable scissor-linkage mechanism
 - Wheel–rail guidance system
 - Retractable protective enclosure
 - Structural support frame
-- Mesh barrier for insect exclusion
+- Protective mesh barrier
 
-### Engineering Validation
+The prototype demonstrated the mechanical feasibility of a retractable physical exclusion system.
 
-To evaluate the feasibility of the design, we conducted three primary tests:
+Testing also revealed opportunities to improve structural rigidity, alignment, and long-term reliability before full-scale vineyard implementation.
 
-#### Structural Stability
-Weights were applied to the scissor linkage to evaluate deformation under load. The structure remained functional but experienced measurable tilt, indicating a need for increased rigidity in future iterations.
-
-#### Wheel–Rail Motion Reliability
-Repeated expansion and contraction cycles were performed to assess motion consistency. While the system initially operated smoothly, later cycles revealed occasional jamming caused by alignment issues.
-
-#### Fastener Reliability
-Fasteners were inspected after repeated operating cycles. Loosening occurred over time due to vibration and repeated motion, highlighting the need for locking mechanisms in future designs.
-
-### Key Findings
-
-The prototype successfully demonstrated the feasibility of a preventative, non-pesticide approach to reducing spotted lanternfly contamination in vineyards.
-
-Future improvements include:
+### Future Design Improvements
 
 - Aluminum 6061 structural members
 - Improved wheel–rail alignment tolerances
@@ -261,14 +261,32 @@ Future improvements include:
 - Motorized actuation
 - Full-scale vineyard field testing
 
-### Final Deliverables
+---
 
-- Client Pitch
-- Functional Prototype
-- Engineering Testing & Validation
-- Bill of Materials
-- Final Exhibit & Client Report
+## Project Reflection
 
-**Final Exhibit & Client Report**
+This project provided an opportunity to explore the complete physical product development process, from identifying a real-world problem to developing and evaluating a functional mechanical prototype.
 
-[View Full Report](https://drive.google.com/file/d/1z8WKW20PFplJ-J2Tj2xMiMDLSPx7s7ro/view?usp=sharing)
+Throughout the design process, our team balanced functionality, structural performance, usability, material selection, and practical implementation constraints.
+
+One of the most valuable aspects of the project was observing how physical testing revealed limitations that were not immediately apparent during concept development.
+
+The experience reinforced the importance of iterative design and using measurable performance data to inform engineering decisions.
+
+---
+
+## Project Documentation
+
+Additional technical documentation, testing procedures, design development, and client deliverables are available in the reports below.
+
+### Functional Prototype Report
+
+[View Full Functional Prototype Report](https://drive.google.com/file/d/1Aa2GAreDVGRJZIGoRSM6plzzSvkc97bm/view?usp=sharing)
+
+### Final Exhibit & Client Report
+
+[View Full Final Report](https://drive.google.com/file/d/1z8WKW20PFplJ-J2Tj2xMiMDLSPx7s7ro/view?usp=sharing)
+
+---
+
+*Developed by the Bug-anators team at Cornell University.*
