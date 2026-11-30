@@ -239,7 +239,8 @@ These criteria provided measurable targets for evaluating functionality and guid
 
 ## Final Design
 
-The final prototype incorporated the core mechanical systems into a retractable vineyard enclosure.
+Our team presented the final design, prototype, and engineering findings through a project exhibit. The presentation communicated our design process, mechanical systems, testing results, and recommendations for future development.
+![Final Project Poster](1.png)
 
 ### Key Features
 
